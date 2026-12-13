@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Limiter",
+  "version": "3.0",
+  "description": "Force browser to keep only 1, 2, 3, or 4 tabs — auto-closes extras and blocks popups",
+  "permissions": ["tabs", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Limiter",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

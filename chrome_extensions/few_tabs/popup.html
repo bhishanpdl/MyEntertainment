@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';">
+  <style>
+    body {
+      width: 280px;
+      padding: 16px;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      margin: 0;
+      background: #1a1a2e;
+      color: #eee;
+    }
+    h3 {
+      margin: 0 0 12px 0;
+      font-size: 16px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .mode-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mode-btn {
+      background: #16213e;
+      border: 2px solid #2a2a4a;
+      border-radius: 10px;
+      padding: 10px 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      color: #666;
+      font-family: inherit;
+      font-size: inherit;
+      opacity: 0.5;
+    }
+    .mode-btn:hover {
+      background: #1a1f3a;
+      transform: translateX(2px);
+      opacity: 0.7;
+    }
+    .mode-btn.active {
+      border-color: #2196f3;
+      background: #0f3460;
+      box-shadow: 0 0 12px rgba(33, 150, 243, 0.3);
+      color: #eee;
+      opacity: 1;
+    }
+    .mode-btn.active .mode-emoji {
+      filter: none;
+    }
+    .mode-emoji {
+      font-size: 22px;
+      min-width: 36px;
+      text-align: center;
+      filter: grayscale(1) brightness(0.5);
+      transition: filter 0.3s ease;
+    }
+    .mode-btn.active .mode-emoji {
+      filter: grayscale(0) brightness(1);
+    }
+    .mode-text {
+      flex: 1;
+    }
+    .mode-title {
+      font-weight: bold;
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+    .mode-desc {
+      font-size: 9px;
+      opacity: 0.7;
+    }
+    .status-badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-left: 8px;
+      transition: all 0.3s ease;
+    }
+    .status-active {
+      background: #4caf50;
+      box-shadow: 0 0 6px #4caf50;
+    }
+    .status-inactive {
+      background: #555;
+    }
+    .status-none {
+      background: #333;
+      box-shadow: none;
+    }
+    hr {
+      margin: 10px 0;
+      border: 0;
+      border-top: 1px solid #0f3460;
+    }
+    .note {
+      font-size: 9px;
+      text-align: center;
+      opacity: 0.6;
+      margin-top: 10px;
+    }
+    .popup-blocker {
+      font-size: 9px;
+      text-align: center;
+      background: #0f3460;
+      border-radius: 8px;
+      padding: 5px;
+      margin-top: 8px;
+      opacity: 0.7;
+    }
+    .popup-blocker.active {
+      opacity: 1;
+      background: #0f3460;
+    }
+    #statusMessage {
+      font-size: 11px;
+      text-align: center;
+      margin-top: 8px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: #0f3460;
+      display: none;
+      min-height: 20px;
+    }
+    #statusMessage.show {
+      display: block;
+    }
+    .no-mode-message {
+      font-size: 11px;
+      text-align: center;
+      color: #888;
+      margin-top: 4px;
+      font-style: italic;
+    }
+    .mode-count {
+      background: #0f3460;
+      color: #2196f3;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: bold;
+      margin-left: auto;
+    }
+    .mode-btn.active .mode-count {
+      background: #2196f3;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h3>
+    🚀 Tab Limiter
+    <span id="activeIndicator" class="status-badge status-none"></span>
+  </h3>
+  
+  <div class="mode-buttons">
+    <button class="mode-btn" data-mode="one" id="btnOne">
+      <div class="mode-emoji">🔒</div>
+      <div class="mode-text">
+        <div class="mode-title">OneTabOnly</div>
+        <div class="mode-desc">Keep ONLY the first tab</div>
+      </div>
+      <span class="mode-count">1</span>
+    </button>
+    
+    <button class="mode-btn" data-mode="two" id="btnTwo">
+      <div class="mode-emoji">🔓</div>
+      <div class="mode-text">
+        <div class="mode-title">OnlyTwo</div>
+        <div class="mode-desc">Keep first 2 tabs</div>
+      </div>
+      <span class="mode-count">2</span>
+    </button>
+    
+    <button class="mode-btn" data-mode="three" id="btnThree">
+      <div class="mode-emoji">🔓</div>
+      <div class="mode-text">
+        <div class="mode-title">OnlyThree</div>
+        <div class="mode-desc">Keep first 3 tabs</div>
+      </div>
+      <span class="mode-count">3</span>
+    </button>
+    
+    <button class="mode-btn" data-mode="four" id="btnFour">
+      <div class="mode-emoji">🔓</div>
+      <div class="mode-text">
+        <div class="mode-title">OnlyFour</div>
+        <div class="mode-desc">Keep first 4 tabs</div>
+      </div>
+      <span class="mode-count">4</span>
+    </button>
+    
+    <button class="mode-btn" data-mode="off" id="btnOff">
+      <div class="mode-emoji">⛔</div>
+      <div class="mode-text">
+        <div class="mode-title">Disabled</div>
+        <div class="mode-desc">No restrictions</div>
+      </div>
+      <span class="mode-count">∞</span>
+    </button>
+  </div>
+  
+  <div id="noModeMessage" class="no-mode-message">💡 Click a mode above to activate</div>
+  
+  <div class="popup-blocker" id="popupBlocker">
+    🛡️ Popup blocker active — new windows redirected to main tab
+  </div>
+  
+  <div id="statusMessage"></div>
+  
+  <div class="note">
+    💡 Changes apply instantly • Extras auto-closed
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
