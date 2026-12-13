@@ -2,7 +2,7 @@
 - Go to reddit Piracy thread > Look at Megathread > Look for goat symbols.
 # Hindi Movie
 - [putlocker](https://search.brave.com/search?q=putlocker), [enthusan](https://search.brave.com/search?q=enthusan), [hdtoday](https://search.brave.com/search?q=hdtoday), [cinemakick](https://search.brave.com/search?q=cinemakick)
-- [hindimovies](https://search.brave.com/search?q=hindimovies), [watchmovies](https://search.brave.com/search?q=watchmovies), [hdmovie2](https://search.brave.com/search?q=hdmovie2)
+- [hindimovies](https://search.brave.com/search?q=hindimovies), [watchmovies](https://search.brave.com/search?q=watchmovies), [hdmovie2](https://search.brave.com/search?q=hdmovie2), [new18.hdhub4u.cl](https://search.brave.com/search?q=hdhub4u)
 - [hindilinks4u](https://search.brave.com/search?q=hindilinks4u), [filmlinks4u.site](https://search.brave.com/search?q=filmlinks4u.site)
 - [movieuniverse](https://search.brave.com/search?q=movieuniverse)
 - [cucuflix](https://search.brave.com/search?q=cucuflix), [dashflix](https://search.brave.com/search?q=dashflix)
