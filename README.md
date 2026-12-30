@@ -1,5 +1,7 @@
 # Reddit
 - Go to reddit Piracy thread > Look at Megathread > Look for goat symbols.
+- [x](https://search.brave.com/search?q=x),
+
 # Hindi Movie
 - [putlocker](https://search.brave.com/search?q=putlocker), [enthusan](https://search.brave.com/search?q=enthusan),  [cinemakick](https://search.brave.com/search?q=cinemakick)
 - [hindimovies](https://search.brave.com/search?q=hindimovies), [watchmovies](https://search.brave.com/search?q=watchmovies), [hdmovie2](https://search.brave.com/search?q=hdmovie2), [new18.hdhub4u.cl](https://search.brave.com/search?q=hdhub4u)
@@ -14,11 +16,11 @@ Asks Registration:
 - [Apne TV](https://search.brave.com/search?q=Apne+TV), [Desi Rulez](https://search.brave.com/search?q=Desi+Rulez), [Desi Serials.tv](https://search.brave.com/search?q=Desi+Serials.tv), [Desi Tashan](https://search.brave.com/search?q=Desi+Tashan), [Desi TV Box](https://search.brave.com/search?q=Desi+TV+Box), [BollyZone](https://search.brave.com/search?q=BollyZone)
 
 # English Movies and Series
-- [putlocker](https://search.brave.com/search?q=putlocker), [TinyZone](https://search.brave.com/search?q=TinyZone), [vidplay.top](https://search.brave.com/search?q=vidplay.top), [nepu.to](https://search.brave.com/search?q=nepu.to)
+- [putlocker](https://search.brave.com/search?q=putlocker), [TinyZone](https://search.brave.com/search?q=TinyZone), [vidplay.top](https://search.brave.com/search?q=vidplay.top), [nepu.to](https://search.brave.com/search?q=nepu.to), [push2play](https://search.brave.com/search?q=push2play)
 - [sflix](https://search.brave.com/search?q=sflix), [flixhd](https://search.brave.com/search?q=flixhd), [hydraflix](https://search.brave.com/search?q=hydraflix), [flixtor](https://search.brave.com/search?q=flixtor), [flixhq](https://search.brave.com/search?q=flixhq)
 - [solarmovie](https://search.brave.com/search?q=solarmovie), [hdmovie2](https://search.brave.com/search?q=hdmovie2)
 - [BMovies](https://search.brave.com/search?q=BMovies), [FMovies](https://search.brave.com/search?q=FMovies), [HiMovies](https://search.brave.com/search?q=HiMovies), [yesmovies](https://search.brave.com/search?q=yesmovies), [watchmovie](https://search.brave.com/search?q=watchmovie)
-- [123movies](https://search.brave.com/search?q=123movies), [321movies](https://search.brave.com/search?q=321movies), [q62movies](https://search.brave.com/search?q=q62movies)
+- [123movies](https://search.brave.com/search?q=123movies), [321movies](https://search.brave.com/search?q=321movies), [q62movies](https://search.brave.com/search?q=q62movies),[1taptv](https://search.brave.com/search?q=1taptv),
 
 # English Series
 - [hdflix](https://search.brave.com/search?q=hdflix), [cineby4u](https://search.brave.com/search?q=cineby4u),[hydraflix](https://search.brave.com/search?q=hydraflix),
