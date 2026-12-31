@@ -3,14 +3,19 @@
 - [x](https://search.brave.com/search?q=x),
 
 # Hindi Movie
-- [putlocker](https://search.brave.com/search?q=putlocker), [enthusan](https://search.brave.com/search?q=enthusan),  [cinemakick](https://search.brave.com/search?q=cinemakick)
+- Best: [NetMirror](https://search.brave.com/search?q=netmirror)
+- [putlocker](https://search.brave.com/search?q=putlocker), [Einthusan](https://search.brave.com/search?q=einthusan),  [cinemakick](https://search.brave.com/search?q=cinemakick)
 - [hindimovies](https://search.brave.com/search?q=hindimovies), [watchmovies](https://search.brave.com/search?q=watchmovies), [hdmovie2](https://search.brave.com/search?q=hdmovie2), [new18.hdhub4u.cl](https://search.brave.com/search?q=hdhub4u)
 - [hindilinks4u](https://search.brave.com/search?q=hindilinks4u), [filmlinks4u.site](https://search.brave.com/search?q=filmlinks4u.site)
 - [movieuniverse](https://search.brave.com/search?q=movieuniverse)
 - [cucuflix](https://search.brave.com/search?q=cucuflix), [dashflix](https://search.brave.com/search?q=dashflix)
+- Examples:
+  + Devara Part 1: Einthusan asks for login after few minutes for hindi dubbed
+  + Hydraflix, hdmovie has Telugu version only
+  + NetMirror has hindi dubbed 
 
 Asks Registration:
-[hdtoday](https://search.brave.com/search?q=hdtoday),
+[hdtoday](https://search.brave.com/search?q=hdtoday), [Einthusan](https://search.brave.com/search?q=einthusan),
 
 # Hindi Series (Brave search links)
 - [Apne TV](https://search.brave.com/search?q=Apne+TV), [Desi Rulez](https://search.brave.com/search?q=Desi+Rulez), [Desi Serials.tv](https://search.brave.com/search?q=Desi+Serials.tv), [Desi Tashan](https://search.brave.com/search?q=Desi+Tashan), [Desi TV Box](https://search.brave.com/search?q=Desi+TV+Box), [BollyZone](https://search.brave.com/search?q=BollyZone)
